@@ -1,0 +1,27 @@
+# Caddy: автоматический HTTPS (Let's Encrypt) для app.onreza.ru
+# WebSocket проксируются прозрачно; заголовки для WS Caddy ставит сам.
+
+app.onreza.ru {
+	encode gzip
+
+	# игровое приложение и REST/WS API
+	handle {
+		reverse_proxy rubezh:8000
+	}
+
+	header {
+		# кэш статичного клиента
+		/cache-control/
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+
+	log {
+		output file /data/access.log {
+			roll_size 50MiB
+			roll_keep 3
+		}
+	}
+}

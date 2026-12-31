@@ -1,0 +1,59 @@
+# Rubezh.io Online — прод-конфигурация: сервер + Caddy (TLS для app.onreza.ru)
+#
+# Запуск из этой папки:   docker compose up -d --build
+
+services:
+  rubezh:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rubezh-server
+    restart: unless-stopped
+    environment:
+      RUBEZH_DOMAIN: ${RUBEZH_DOMAIN:-app.onreza.ru}
+      RUBEZH_TICK_RATE: ${RUBEZH_TICK_RATE:-30}
+      RUBEZH_SNAP_RATE: ${RUBEZH_SNAP_RATE:-15}
+      RUBEZH_ROOM_MAX_HUMANS: ${RUBEZH_ROOM_MAX_HUMANS:-40}
+      RUBEZH_MAX_PLAYERS_TOTAL: ${RUBEZH_MAX_PLAYERS_TOTAL:-500}
+      RUBEZH_BR_LOBBY_SIZE: ${RUBEZH_BR_LOBBY_SIZE:-60}
+      RUBEZH_TDM_TARGET_KILLS: ${RUBEZH_TDM_TARGET_KILLS:-25}
+      RUBEZH_BOMB_TARGET_WINS: ${RUBEZH_BOMB_TARGET_WINS:-3}
+    expose:
+      - "8000"
+    networks: [rubezh]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).status == 200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1G
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: rubezh-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"   # HTTP/3
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      rubezh:
+        condition: service_healthy
+    networks: [rubezh]
+
+networks:
+  rubezh:
+    driver: bridge
+
+volumes:
+  caddy_data:
+  caddy_config:

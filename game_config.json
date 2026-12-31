@@ -1,0 +1,2356 @@
+{
+ "WEAPONS": {
+  "p90": {
+   "id": "p90",
+   "name": "P90",
+   "ammoType": "9mm",
+   "damage": 11,
+   "fireRate": 15,
+   "bulletSpeed": 1180,
+   "range": 620,
+   "spread": 0.085,
+   "pellets": 1,
+   "magSize": 50,
+   "reloadTime": 2.1,
+   "auto": true,
+   "recoilKick": 2,
+   "barrelLength": 32,
+   "barrelWidth": 9,
+   "color": "#2b3138",
+   "accent": "#35e0c2",
+   "soundType": "pistol",
+   "movePenalty": 0.97,
+   "tracerWidth": 2.4,
+   "tracerLength": 34,
+   "shake": 0.14
+  },
+  "aa12": {
+   "id": "aa12",
+   "name": "AA-12",
+   "ammoType": "12ga",
+   "damage": 8,
+   "fireRate": 3.6,
+   "bulletSpeed": 900,
+   "range": 430,
+   "spread": 0.17,
+   "pellets": 7,
+   "magSize": 20,
+   "reloadTime": 2.9,
+   "auto": true,
+   "recoilKick": 7,
+   "barrelLength": 40,
+   "barrelWidth": 11,
+   "color": "#24272b",
+   "accent": "#ff7a2f",
+   "soundType": "shotgun",
+   "movePenalty": 0.88,
+   "tracerWidth": 2.2,
+   "tracerLength": 26,
+   "shake": 0.4
+  },
+  "gauss": {
+   "id": "gauss",
+   "name": "Гаусс",
+   "ammoType": "762",
+   "damage": 95,
+   "fireRate": 0.8,
+   "bulletSpeed": 2600,
+   "range": 1300,
+   "spread": 0.004,
+   "pellets": 1,
+   "magSize": 5,
+   "reloadTime": 3,
+   "auto": false,
+   "recoilKick": 12,
+   "barrelLength": 54,
+   "barrelWidth": 10,
+   "color": "#1d2740",
+   "accent": "#46c8ff",
+   "soundType": "sniper",
+   "movePenalty": 0.86,
+   "tracerWidth": 5,
+   "tracerLength": 90,
+   "shake": 0.65
+  },
+  "fists": {
+   "id": "fists",
+   "name": "Кулаки",
+   "damage": 24,
+   "fireRate": 3.8,
+   "bulletSpeed": 0,
+   "range": 54,
+   "spread": 0,
+   "pellets": 0,
+   "magSize": 0,
+   "reloadTime": 0,
+   "auto": false,
+   "recoilKick": 0,
+   "barrelLength": 0,
+   "barrelWidth": 0,
+   "color": "#d9a473",
+   "accent": "#9f7048",
+   "soundType": "melee",
+   "movePenalty": 1,
+   "tracerWidth": 0,
+   "tracerLength": 0,
+   "shake": 0.12
+  },
+  "m9": {
+   "id": "m9",
+   "name": "M9",
+   "ammoType": "9mm",
+   "damage": 14,
+   "fireRate": 6.2,
+   "bulletSpeed": 1080,
+   "range": 640,
+   "spread": 0.06,
+   "pellets": 1,
+   "magSize": 15,
+   "reloadTime": 1.45,
+   "auto": false,
+   "recoilKick": 3,
+   "barrelLength": 28,
+   "barrelWidth": 6,
+   "color": "#303437",
+   "accent": "#5d6368",
+   "soundType": "pistol",
+   "movePenalty": 0.98,
+   "tracerWidth": 2.2,
+   "tracerLength": 32,
+   "shake": 0.16
+  },
+  "mp5": {
+   "id": "mp5",
+   "name": "MP5",
+   "ammoType": "9mm",
+   "damage": 12.5,
+   "fireRate": 11.2,
+   "bulletSpeed": 1140,
+   "range": 680,
+   "spread": 0.085,
+   "pellets": 1,
+   "magSize": 30,
+   "reloadTime": 1.9,
+   "auto": true,
+   "recoilKick": 3.5,
+   "barrelLength": 36,
+   "barrelWidth": 8,
+   "color": "#25292c",
+   "accent": "#4e555b",
+   "soundType": "smg",
+   "movePenalty": 0.95,
+   "tracerWidth": 2.4,
+   "tracerLength": 36,
+   "shake": 0.18
+  },
+  "ak47": {
+   "id": "ak47",
+   "name": "AK-47",
+   "ammoType": "762",
+   "damage": 18,
+   "fireRate": 8.8,
+   "bulletSpeed": 1320,
+   "range": 860,
+   "spread": 0.055,
+   "pellets": 1,
+   "magSize": 30,
+   "reloadTime": 2.3,
+   "auto": true,
+   "recoilKick": 5.2,
+   "barrelLength": 48,
+   "barrelWidth": 8.5,
+   "color": "#2b2d2e",
+   "accent": "#8a5229",
+   "soundType": "rifle",
+   "movePenalty": 0.91,
+   "tracerWidth": 2.8,
+   "tracerLength": 48,
+   "shake": 0.3
+  },
+  "m870": {
+   "id": "m870",
+   "name": "M870",
+   "ammoType": "12ga",
+   "damage": 13.5,
+   "fireRate": 1.3,
+   "bulletSpeed": 980,
+   "range": 420,
+   "spread": 0.31,
+   "pellets": 10,
+   "magSize": 5,
+   "reloadTime": 2.35,
+   "auto": false,
+   "recoilKick": 9,
+   "barrelLength": 46,
+   "barrelWidth": 9.5,
+   "color": "#232627",
+   "accent": "#7d4d2a",
+   "soundType": "shotgun",
+   "movePenalty": 0.9,
+   "tracerWidth": 2.5,
+   "tracerLength": 34,
+   "shake": 0.56
+  },
+  "saiga": {
+   "id": "saiga",
+   "name": "Сайга-12",
+   "ammoType": "12ga",
+   "damage": 11.5,
+   "fireRate": 3.1,
+   "bulletSpeed": 1040,
+   "range": 400,
+   "spread": 0.25,
+   "pellets": 7,
+   "magSize": 8,
+   "reloadTime": 2.5,
+   "auto": true,
+   "recoilKick": 7,
+   "barrelLength": 48,
+   "barrelWidth": 10,
+   "color": "#242728",
+   "accent": "#4a4e52",
+   "soundType": "shotgun",
+   "movePenalty": 0.89,
+   "tracerWidth": 2.4,
+   "tracerLength": 32,
+   "shake": 0.44
+  },
+  "mosin": {
+   "id": "mosin",
+   "name": "Мосинка",
+   "ammoType": "762",
+   "damage": 64,
+   "fireRate": 0.85,
+   "bulletSpeed": 1850,
+   "range": 1450,
+   "spread": 0.012,
+   "pellets": 1,
+   "magSize": 5,
+   "reloadTime": 2.6,
+   "auto": false,
+   "recoilKick": 9,
+   "barrelLength": 58,
+   "barrelWidth": 7.5,
+   "color": "#2e3133",
+   "accent": "#6f4324",
+   "soundType": "sniper",
+   "movePenalty": 0.88,
+   "tracerWidth": 3.4,
+   "tracerLength": 78,
+   "shake": 0.58
+  },
+  "awm": {
+   "id": "awm",
+   "name": "AWM",
+   "ammoType": "762",
+   "damage": 88,
+   "fireRate": 0.68,
+   "bulletSpeed": 2250,
+   "range": 1950,
+   "spread": 0.006,
+   "pellets": 1,
+   "magSize": 5,
+   "reloadTime": 2.9,
+   "auto": false,
+   "recoilKick": 11,
+   "barrelLength": 64,
+   "barrelWidth": 8,
+   "color": "#2a3326",
+   "accent": "#596b45",
+   "soundType": "sniper",
+   "movePenalty": 0.85,
+   "tracerWidth": 4,
+   "tracerLength": 105,
+   "shake": 0.72
+  },
+  "dp28": {
+   "id": "dp28",
+   "name": "DP-28",
+   "ammoType": "762",
+   "damage": 16,
+   "fireRate": 9,
+   "bulletSpeed": 1360,
+   "range": 920,
+   "spread": 0.068,
+   "pellets": 1,
+   "magSize": 60,
+   "reloadTime": 3.1,
+   "auto": true,
+   "recoilKick": 4.5,
+   "barrelLength": 54,
+   "barrelWidth": 10,
+   "color": "#2c3032",
+   "accent": "#5c4b34",
+   "soundType": "lmg",
+   "movePenalty": 0.84,
+   "tracerWidth": 2.9,
+   "tracerLength": 50,
+   "shake": 0.28
+  },
+  "deagle": {
+   "id": "deagle",
+   "name": "Deagle",
+   "ammoType": "762",
+   "damage": 36,
+   "fireRate": 3.6,
+   "bulletSpeed": 1320,
+   "range": 760,
+   "spread": 0.045,
+   "pellets": 1,
+   "magSize": 7,
+   "reloadTime": 1.75,
+   "auto": false,
+   "recoilKick": 7.5,
+   "barrelLength": 32,
+   "barrelWidth": 7.5,
+   "color": "#9aa0a6",
+   "accent": "#2c3034",
+   "soundType": "pistol",
+   "movePenalty": 0.96,
+   "tracerWidth": 3,
+   "tracerLength": 42,
+   "shake": 0.42
+  },
+  "vector": {
+   "id": "vector",
+   "name": "Vector",
+   "ammoType": "9mm",
+   "damage": 10.5,
+   "fireRate": 18,
+   "bulletSpeed": 1180,
+   "range": 560,
+   "spread": 0.11,
+   "pellets": 1,
+   "magSize": 25,
+   "reloadTime": 1.65,
+   "auto": true,
+   "recoilKick": 2.8,
+   "barrelLength": 34,
+   "barrelWidth": 9.5,
+   "color": "#2d3133",
+   "accent": "#a89166",
+   "soundType": "smg",
+   "movePenalty": 0.96,
+   "tracerWidth": 2.2,
+   "tracerLength": 32,
+   "shake": 0.16
+  },
+  "m416": {
+   "id": "m416",
+   "name": "M416",
+   "ammoType": "556",
+   "damage": 15.5,
+   "fireRate": 10.2,
+   "bulletSpeed": 1460,
+   "range": 920,
+   "spread": 0.038,
+   "pellets": 1,
+   "magSize": 30,
+   "reloadTime": 2.05,
+   "auto": true,
+   "recoilKick": 3.8,
+   "barrelLength": 48,
+   "barrelWidth": 8,
+   "color": "#23282b",
+   "accent": "#48544f",
+   "soundType": "rifle",
+   "movePenalty": 0.92,
+   "tracerWidth": 2.7,
+   "tracerLength": 52,
+   "shake": 0.24
+  },
+  "scar": {
+   "id": "scar",
+   "name": "SCAR-L",
+   "ammoType": "556",
+   "damage": 18.5,
+   "fireRate": 7.9,
+   "bulletSpeed": 1500,
+   "range": 960,
+   "spread": 0.03,
+   "pellets": 1,
+   "magSize": 24,
+   "reloadTime": 2.1,
+   "auto": true,
+   "recoilKick": 4.5,
+   "barrelLength": 48,
+   "barrelWidth": 9,
+   "color": "#3a3428",
+   "accent": "#b89f6d",
+   "soundType": "rifle",
+   "movePenalty": 0.91,
+   "tracerWidth": 2.9,
+   "tracerLength": 54,
+   "shake": 0.28
+  },
+  "mp220": {
+   "id": "mp220",
+   "name": "MP220",
+   "ammoType": "12ga",
+   "damage": 14.5,
+   "fireRate": 5.5,
+   "bulletSpeed": 1020,
+   "range": 390,
+   "spread": 0.34,
+   "pellets": 10,
+   "magSize": 2,
+   "reloadTime": 1.85,
+   "auto": false,
+   "recoilKick": 12,
+   "barrelLength": 45,
+   "barrelWidth": 11.5,
+   "color": "#292c2e",
+   "accent": "#6e4022",
+   "soundType": "shotgun",
+   "movePenalty": 0.92,
+   "tracerWidth": 2.6,
+   "tracerLength": 32,
+   "shake": 0.72
+  },
+  "svd": {
+   "id": "svd",
+   "name": "СВД",
+   "ammoType": "762",
+   "damage": 48,
+   "fireRate": 2.4,
+   "bulletSpeed": 1960,
+   "range": 1650,
+   "spread": 0.015,
+   "pellets": 1,
+   "magSize": 10,
+   "reloadTime": 2.45,
+   "auto": false,
+   "recoilKick": 7.5,
+   "barrelLength": 60,
+   "barrelWidth": 7.5,
+   "color": "#2c2f30",
+   "accent": "#7a4626",
+   "soundType": "sniper",
+   "movePenalty": 0.87,
+   "tracerWidth": 3.3,
+   "tracerLength": 82,
+   "shake": 0.48
+  },
+  "m249": {
+   "id": "m249",
+   "name": "M249",
+   "ammoType": "556",
+   "damage": 15,
+   "fireRate": 11.5,
+   "bulletSpeed": 1440,
+   "range": 940,
+   "spread": 0.062,
+   "pellets": 1,
+   "magSize": 100,
+   "reloadTime": 3.6,
+   "auto": true,
+   "recoilKick": 4,
+   "barrelLength": 56,
+   "barrelWidth": 11,
+   "color": "#292d2c",
+   "accent": "#546348",
+   "soundType": "lmg",
+   "movePenalty": 0.82,
+   "tracerWidth": 2.8,
+   "tracerLength": 52,
+   "shake": 0.25
+  },
+  "frag": {
+   "id": "frag",
+   "name": "Граната",
+   "damage": 118,
+   "fireRate": 1.4,
+   "bulletSpeed": 540,
+   "range": 480,
+   "spread": 0,
+   "pellets": 0,
+   "magSize": 1,
+   "reloadTime": 0.4,
+   "auto": false,
+   "recoilKick": 0,
+   "barrelLength": 0,
+   "barrelWidth": 0,
+   "color": "#4e5d38",
+   "accent": "#8a9e58",
+   "soundType": "grenade",
+   "movePenalty": 1,
+   "tracerWidth": 0,
+   "tracerLength": 0,
+   "shake": 0.1
+  }
+ },
+ "ITEM_LABELS": {
+  "m9": "M9",
+  "deagle": "Deagle",
+  "mp5": "MP5",
+  "vector": "Vector",
+  "ak47": "AK-47",
+  "m416": "M416",
+  "p90": "P90",
+  "aa12": "AA-12",
+  "gauss": "Гаусс",
+  "scar": "SCAR-L",
+  "m870": "M870",
+  "mp220": "MP220",
+  "saiga": "Сайга-12",
+  "mosin": "Мосинка",
+  "svd": "СВД",
+  "awm": "AWM",
+  "dp28": "DP-28",
+  "m249": "M249",
+  "ammo_9mm": "9 мм",
+  "ammo_556": "5.56 мм",
+  "ammo_762": "7.62 мм",
+  "ammo_12ga": "12 калибр",
+  "bandage": "Бинт",
+  "medkit": "Аптечка",
+  "soda": "Энергетик",
+  "painkiller": "Обезбол",
+  "frag": "Граната",
+  "smoke": "Дымовуха",
+  "molotov": "Молотов",
+  "vest1": "Жилет ур.1",
+  "vest2": "Жилет ур.2",
+  "vest3": "Жилет ур.3",
+  "helmet1": "Шлем ур.1",
+  "helmet2": "Шлем ур.2",
+  "helmet3": "Шлем ур.3",
+  "pack1": "Рюкзак ур.1",
+  "pack2": "Рюкзак ур.2",
+  "pack3": "Рюкзак ур.3",
+  "scope2": "Прицел 2x",
+  "scope4": "Прицел 4x"
+ },
+ "AMMO_COLORS": {
+  "9mm": "#e7c147",
+  "556": "#53c25b",
+  "762": "#3b82d6",
+  "12ga": "#d94b3d"
+ },
+ "BASE_AMMO_CAP": {
+  "9mm": 140,
+  "556": 120,
+  "762": 100,
+  "12ga": 36
+ },
+ "PACK_AMMO_MULT": [
+  1,
+  1.5,
+  2.2,
+  3
+ ],
+ "PACK_MED_CAP": [
+  {
+   "bandage": 5,
+   "medkit": 2,
+   "soda": 2,
+   "painkiller": 1,
+   "frag": 3,
+   "smoke": 3,
+   "molotov": 1
+  },
+  {
+   "bandage": 8,
+   "medkit": 3,
+   "soda": 4,
+   "painkiller": 2,
+   "frag": 5,
+   "smoke": 5,
+   "molotov": 2
+  },
+  {
+   "bandage": 12,
+   "medkit": 4,
+   "soda": 6,
+   "painkiller": 3,
+   "frag": 7,
+   "smoke": 7,
+   "molotov": 3
+  },
+  {
+   "bandage": 16,
+   "medkit": 5,
+   "soda": 8,
+   "painkiller": 4,
+   "frag": 9,
+   "smoke": 9,
+   "molotov": 4
+  }
+ ],
+ "VEST_REDUCTION": [
+  0,
+  0.25,
+  0.38,
+  0.5
+ ],
+ "HELMET_REDUCTION": [
+  0,
+  0.12,
+  0.2,
+  0.3
+ ],
+ "STORM_PHASES": [
+  {
+   "wait": 28,
+   "shrink": 38,
+   "radius": 6800,
+   "dps": 1.8
+  },
+  {
+   "wait": 22,
+   "shrink": 34,
+   "radius": 4000.0,
+   "dps": 3.5
+  },
+  {
+   "wait": 18,
+   "shrink": 28,
+   "radius": 2200,
+   "dps": 6
+  },
+  {
+   "wait": 15,
+   "shrink": 24,
+   "radius": 1100,
+   "dps": 9.5
+  },
+  {
+   "wait": 12,
+   "shrink": 20,
+   "radius": 420,
+   "dps": 14
+  },
+  {
+   "wait": 10,
+   "shrink": 16,
+   "radius": 0,
+   "dps": 20
+  }
+ ],
+ "BOT_NAMES": [
+  "Волк",
+  "Сокол",
+  "Беркут",
+  "Тигр",
+  "Гром",
+  "Шторм",
+  "Кобра",
+  "Рысь",
+  "Ветер",
+  "Град",
+  "Барс",
+  "Ястреб",
+  "Фантом",
+  "Кедр",
+  "Рубеж",
+  "Спарта",
+  "Туман",
+  "Молот",
+  "Скала",
+  "Кабан",
+  "Лис",
+  "Коршун",
+  "Дрозд",
+  "Зубр",
+  "Вектор",
+  "Искра",
+  "Броня",
+  "Тайга",
+  "Вихрь",
+  "Сабля",
+  "Атлант",
+  "Буран",
+  "Скат",
+  "Кварц",
+  "Орел",
+  "Степь",
+  "Грани",
+  "Зенит",
+  "Пульс",
+  "Щит",
+  "Клинок",
+  "Стрела",
+  "Комета",
+  "Маяк",
+  "Север",
+  "Байкал",
+  "Тундра",
+  "Пик",
+  "Топаз",
+  "Кремень",
+  "Булава",
+  "Рубин",
+  "Штиль",
+  "Шквал",
+  "Ирбис",
+  "Варг",
+  "Сапфир",
+  "Янтарь",
+  "Оникс",
+  "Карат",
+  "Уран",
+  "Титан",
+  "Кобальт",
+  "Аргон"
+ ],
+ "BOT_COLORS": [
+  "#d4a071",
+  "#c78f65",
+  "#e0b384",
+  "#b8825b",
+  "#cfa378",
+  "#d99e6f"
+ ],
+ "KNIVES": {
+  "fists": {
+   "id": "fists",
+   "name": "Кулаки",
+   "rarity": "common",
+   "rarityColor": "#98a684",
+   "bladeColor": "#d9a473",
+   "edgeColor": "#d9a473",
+   "handleColor": "#d9a473",
+   "guardColor": "#9f7048",
+   "damage": 24,
+   "range": 54,
+   "fireRate": 3.8,
+   "desc": "Классический ближний бой"
+  },
+  "m9": {
+   "id": "m9",
+   "name": "M9 Bayonet",
+   "rarity": "epic",
+   "rarityColor": "#d96bff",
+   "bladeColor": "#8d99a6",
+   "edgeColor": "#e4eef7",
+   "handleColor": "#2d3b2b",
+   "guardColor": "#3a3f44",
+   "damage": 28,
+   "range": 64,
+   "fireRate": 3.8,
+   "desc": "Штык-нож с зубцами"
+  },
+  "karambit": {
+   "id": "karambit",
+   "name": "Karambit",
+   "rarity": "legendary",
+   "rarityColor": "#ffb74d",
+   "bladeColor": "#9aa5b1",
+   "edgeColor": "#f2f7fc",
+   "handleColor": "#1f2326",
+   "guardColor": "#3d454c",
+   "damage": 30,
+   "range": 60,
+   "fireRate": 4.3,
+   "desc": "Изогнутый коготь с кольцом"
+  },
+  "butterfly": {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "rarity": "legendary",
+   "rarityColor": "#ffb74d",
+   "bladeColor": "#a6b1bc",
+   "edgeColor": "#f5fbff",
+   "handleColor": "#282d33",
+   "guardColor": "#4c545c",
+   "damage": 28,
+   "range": 62,
+   "fireRate": 4.4,
+   "desc": "Быстрый балисонг"
+  },
+  "bowie": {
+   "id": "bowie",
+   "name": "Bowie",
+   "rarity": "rare",
+   "rarityColor": "#4fc3f7",
+   "bladeColor": "#7e8994",
+   "edgeColor": "#dce6f0",
+   "handleColor": "#593b24",
+   "guardColor": "#8f7245",
+   "damage": 34,
+   "range": 68,
+   "fireRate": 3.2,
+   "desc": "Тяжёлый широкий тесак"
+  },
+  "kunai": {
+   "id": "kunai",
+   "name": "Kunai",
+   "rarity": "epic",
+   "rarityColor": "#d96bff",
+   "bladeColor": "#4f5761",
+   "edgeColor": "#cbd5e0",
+   "handleColor": "#942828",
+   "guardColor": "#2d3136",
+   "damage": 26,
+   "range": 61,
+   "fireRate": 4.5,
+   "desc": "Лёгкий клинок с кольцом"
+  },
+  "katana": {
+   "id": "katana",
+   "name": "Танто",
+   "rarity": "legendary",
+   "rarityColor": "#ffb74d",
+   "bladeColor": "#bcc7d1",
+   "edgeColor": "#ffffff",
+   "handleColor": "#1e1b24",
+   "guardColor": "#d9a938",
+   "damage": 32,
+   "range": 72,
+   "fireRate": 3.4,
+   "desc": "Удлинённый острый клинок"
+  }
+ },
+ "FUN_THEMES": {
+  "mirage": {
+   "ground": "#cdb383",
+   "grid": "rgba(112, 84, 46, 0.14)",
+   "wall": "#9a7b57",
+   "wallEdge": "#5a4330",
+   "wallLight": "#b39370",
+   "mini": "#c2a57a",
+   "miniWall": "#6e563c"
+  },
+  "dust2": {
+   "ground": "#dcc58f",
+   "grid": "rgba(120, 96, 50, 0.14)",
+   "wall": "#b08c5c",
+   "wallEdge": "#6b5133",
+   "wallLight": "#c9a877",
+   "mini": "#cdb483",
+   "miniWall": "#7d6340"
+  },
+  "cache": {
+   "ground": "#b9b79a",
+   "grid": "rgba(70, 78, 50, 0.14)",
+   "wall": "#7f8a78",
+   "wallEdge": "#434b40",
+   "wallLight": "#9aa594",
+   "mini": "#b4b297",
+   "miniWall": "#5b655a"
+  }
+ },
+ "FUN_MAPS": [
+  {
+   "id": "mirage",
+   "name": "Мираж",
+   "sub": "Марокканский городок: мид, коннектор, дворец и квартиры",
+   "theme": {
+    "ground": "#cdb383",
+    "grid": "rgba(112, 84, 46, 0.14)",
+    "wall": "#9a7b57",
+    "wallEdge": "#5a4330",
+    "wallLight": "#b39370",
+    "mini": "#c2a57a",
+    "miniWall": "#6e563c"
+   },
+   "rows": [
+    "##############################",
+    "#..........###...#mmmm.......#",
+    "#..........###...#mmmm.......#",
+    "#..........###....mmmm.......#",
+    "#..........###....mmmm.......#",
+    "#.................mmmm.......#",
+    "#..........###...#mmmm.......#",
+    "#####..#######...##..........#",
+    "#####..#######...##..........#",
+    "#####..#######...............#",
+    "#####..#######...............#",
+    "#####..#######...............#",
+    "#####..#######...###..####..##",
+    "###hhhhh######...###..####..##",
+    "###hhhhh######...###..####..##",
+    "###hhhhh######...###..##CCCCC#",
+    "###hhhhh######...###..##CCCCC#",
+    "###hhhhhuuuuuu...##pppp#CCCCC#",
+    "###hhhhhuuuuuu...##pppp#CCCCC#",
+    "###hhhhhuuuuuu...##pppp#CCCCC#",
+    "###hhhhhuuuuuu...##pppp#CCCCC#",
+    "###hhhhhuuuuuu...##pppp#CCCCC#",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "#TTTTTTTTTTTTTTTTTTTTTT#######",
+    "##############################"
+   ],
+   "buildings": [
+    [
+     "house",
+     18,
+     1,
+     4,
+     6
+    ],
+    [
+     "warehouse",
+     3,
+     13,
+     5,
+     9
+    ],
+    [
+     "bunker",
+     19,
+     17,
+     4,
+     5
+    ]
+   ],
+   "extraWalls": [
+    [
+     3,
+     15,
+     3,
+     1
+    ],
+    [
+     5,
+     19,
+     3,
+     1
+    ],
+    [
+     19,
+     19,
+     2,
+     1
+    ],
+    [
+     21,
+     20,
+     1,
+     2
+    ]
+   ],
+   "crates": [
+    [
+     24,
+     2,
+     "bunker_crate"
+    ],
+    [
+     27,
+     8
+    ],
+    [
+     23,
+     6
+    ],
+    [
+     26,
+     4
+    ],
+    [
+     25,
+     9,
+     "bunker_crate"
+    ],
+    [
+     2,
+     2,
+     "bunker_crate"
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     15,
+     8,
+     "bunker_crate"
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     15,
+     16
+    ],
+    [
+     19,
+     3
+    ],
+    [
+     21,
+     5
+    ],
+    [
+     20,
+     18,
+     "bunker_crate"
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     6,
+     19
+    ],
+    [
+     18,
+     9
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     16,
+     23
+    ],
+    [
+     10,
+     27,
+     "bunker_crate"
+    ],
+    [
+     12,
+     5
+    ]
+   ],
+   "barrels": [
+    [
+     28,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     15,
+     14
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     26,
+     16
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     6,
+     9
+    ]
+   ],
+   "trees": [
+    [
+     2,
+     27
+    ],
+    [
+     8,
+     26
+    ],
+    [
+     14,
+     28
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     7,
+     23
+    ]
+   ],
+   "bushes": [
+    [
+     11,
+     24
+    ],
+    [
+     17,
+     23
+    ],
+    [
+     3,
+     23
+    ],
+    [
+     20,
+     26
+    ]
+   ],
+   "rocks": [],
+   "loot": [
+    [
+     "awm",
+     27,
+     2,
+     1
+    ],
+    [
+     "m249",
+     23,
+     8,
+     1
+    ],
+    [
+     "scar",
+     2,
+     4,
+     1
+    ],
+    [
+     "vector",
+     8,
+     2,
+     1
+    ],
+    [
+     "medkit",
+     15,
+     11,
+     1
+    ],
+    [
+     "medkit",
+     15,
+     13,
+     1
+    ],
+    [
+     "vest3",
+     25,
+     5,
+     1
+    ],
+    [
+     "helmet3",
+     24,
+     3,
+     1
+    ],
+    [
+     "frag",
+     15,
+     9,
+     2
+    ],
+    [
+     "frag",
+     5,
+     23,
+     2
+    ],
+    [
+     "molotov",
+     21,
+     9,
+     2
+    ],
+    [
+     "smoke",
+     5,
+     22,
+     2
+    ],
+    [
+     "smoke",
+     26,
+     17,
+     2
+    ],
+    [
+     "ammo_556",
+     12,
+     5,
+     60
+    ],
+    [
+     "ammo_762",
+     21,
+     10,
+     60
+    ],
+    [
+     "ammo_556",
+     26,
+     13,
+     60
+    ],
+    [
+     "painkiller",
+     20,
+     4,
+     1
+    ],
+    [
+     "bandage",
+     12,
+     26,
+     3
+    ],
+    [
+     "ammo_762",
+     6,
+     9,
+     60
+    ]
+   ],
+   "sites": [
+    [
+     "A",
+     25,
+     5,
+     330
+    ],
+    [
+     "B",
+     5,
+     4,
+     330
+    ]
+   ],
+   "spawnsBlue": [
+    [
+     9,
+     26
+    ],
+    [
+     11,
+     26
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     15,
+     26
+    ],
+    [
+     17,
+     26
+    ]
+   ],
+   "spawnsRed": [
+    [
+     24,
+     17
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     26,
+     17
+    ],
+    [
+     27,
+     17
+    ],
+    [
+     25,
+     18
+    ]
+   ],
+   "zones": [
+    [
+     "rgba(40, 36, 48, 0.30)",
+     8,
+     17,
+     6,
+     1
+    ],
+    [
+     "rgba(66, 165, 245, 0.10)",
+     1,
+     22,
+     22,
+     7
+    ],
+    [
+     "rgba(239, 83, 80, 0.10)",
+     24,
+     15,
+     5,
+     5
+    ],
+    [
+     "rgba(60, 50, 40, 0.12)",
+     18,
+     1,
+     4,
+     6
+    ],
+    [
+     "rgba(60, 50, 40, 0.12)",
+     19,
+     17,
+     4,
+     5
+    ],
+    [
+     "rgba(60, 50, 40, 0.10)",
+     3,
+     13,
+     5,
+     9
+    ]
+   ],
+   "labels": [
+    [
+     "КУХНЯ",
+     12,
+     5,
+     34
+    ],
+    [
+     "ВЕРХНИЙ МИД",
+     15,
+     2,
+     36
+    ],
+    [
+     "МИД",
+     15,
+     12,
+     48
+    ],
+    [
+     "РЫНОК",
+     20,
+     3,
+     36
+    ],
+    [
+     "КОННЕКТОР",
+     19,
+     10,
+     34
+    ],
+    [
+     "ПАНДУС A",
+     26,
+     13,
+     34
+    ],
+    [
+     "СПАВН CT",
+     26,
+     18,
+     36
+    ],
+    [
+     "ДВОРЕЦ",
+     21,
+     19,
+     40
+    ],
+    [
+     "ПОДЗЕМКА",
+     11,
+     17,
+     34
+    ],
+    [
+     "КВАРТИРЫ",
+     5,
+     17,
+     36
+    ],
+    [
+     "ВЫХОД ИЗ КВАРТИР",
+     5,
+     10,
+     30
+    ],
+    [
+     "СПАВН Т",
+     12,
+     25,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "dust2",
+   "name": "Даст II",
+   "sub": "Классика пустыни: длинная A, кошка, туннели и мид",
+   "theme": {
+    "ground": "#dcc58f",
+    "grid": "rgba(120, 96, 50, 0.14)",
+    "wall": "#b08c5c",
+    "wallEdge": "#6b5133",
+    "wallLight": "#c9a877",
+    "mini": "#cdb483",
+    "miniWall": "#7d6340"
+   },
+   "rows": [
+    "##############################",
+    "#.......#####...CCCCC##......#",
+    "#.......#####...CCCCC##......#",
+    "#...............CCCCC##......#",
+    "#.......#####...CCCCC##......#",
+    "#.......#####...#######......#",
+    "#.......#####...#######......#",
+    "#.......#####................#",
+    "###...#######..........#..#..#",
+    "###...#######...########..#..#",
+    "###...#######...########..#..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###.............###########..#",
+    "###.............###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...#######...###########..#",
+    "###...##TTTTTTTTTTTT#######..#",
+    "###.....TTTTTTTTTTTT#######..#",
+    "###.....TTTTTTTTTTTT#######..#",
+    "########TTTTTTTTTTTT.........#",
+    "########TTTTTTTTTTTT.........#",
+    "########TTTTTTTTTTTT##########",
+    "##############################"
+   ],
+   "buildings": [],
+   "extraWalls": [],
+   "crates": [
+    [
+     2,
+     2,
+     "bunker_crate"
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     25,
+     2,
+     "bunker_crate"
+    ],
+    [
+     27,
+     5
+    ],
+    [
+     23,
+     4
+    ],
+    [
+     26,
+     7
+    ],
+    [
+     14,
+     8,
+     "bunker_crate"
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     15,
+     19
+    ],
+    [
+     4,
+     12
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     28,
+     20
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     19,
+     7
+    ],
+    [
+     21,
+     8
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     17,
+     27
+    ],
+    [
+     13,
+     26
+    ]
+   ],
+   "barrels": [
+    [
+     1,
+     4
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     14,
+     11
+    ],
+    [
+     4,
+     17
+    ],
+    [
+     27,
+     24
+    ],
+    [
+     18,
+     25
+    ],
+    [
+     23,
+     2
+    ],
+    [
+     9,
+     26
+    ]
+   ],
+   "trees": [
+    [
+     8,
+     28
+    ],
+    [
+     18,
+     24
+    ],
+    [
+     12,
+     23
+    ]
+   ],
+   "bushes": [
+    [
+     15,
+     28
+    ],
+    [
+     6,
+     24
+    ],
+    [
+     19,
+     26
+    ],
+    [
+     11,
+     27
+    ]
+   ],
+   "rocks": [],
+   "loot": [
+    [
+     "awm",
+     27,
+     2,
+     1
+    ],
+    [
+     "m249",
+     23,
+     3,
+     1
+    ],
+    [
+     "scar",
+     2,
+     3,
+     1
+    ],
+    [
+     "vector",
+     6,
+     4,
+     1
+    ],
+    [
+     "medkit",
+     14,
+     12,
+     1
+    ],
+    [
+     "medkit",
+     14,
+     17,
+     1
+    ],
+    [
+     "vest3",
+     25,
+     4,
+     1
+    ],
+    [
+     "helmet3",
+     26,
+     2,
+     1
+    ],
+    [
+     "frag",
+     14,
+     9,
+     2
+    ],
+    [
+     "frag",
+     10,
+     25,
+     2
+    ],
+    [
+     "molotov",
+     20,
+     7,
+     2
+    ],
+    [
+     "smoke",
+     9,
+     27,
+     2
+    ],
+    [
+     "smoke",
+     18,
+     1,
+     2
+    ],
+    [
+     "ammo_556",
+     10,
+     3,
+     60
+    ],
+    [
+     "ammo_762",
+     14,
+     15,
+     60
+    ],
+    [
+     "ammo_556",
+     27,
+     15,
+     60
+    ],
+    [
+     "painkiller",
+     17,
+     2,
+     1
+    ],
+    [
+     "bandage",
+     13,
+     25,
+     3
+    ],
+    [
+     "ammo_762",
+     4,
+     14,
+     60
+    ]
+   ],
+   "sites": [
+    [
+     "A",
+     25,
+     3,
+     330
+    ],
+    [
+     "B",
+     4,
+     4,
+     330
+    ]
+   ],
+   "spawnsBlue": [
+    [
+     9,
+     26
+    ],
+    [
+     11,
+     26
+    ],
+    [
+     13,
+     26
+    ],
+    [
+     15,
+     26
+    ],
+    [
+     17,
+     26
+    ]
+   ],
+   "spawnsRed": [
+    [
+     17,
+     2
+    ],
+    [
+     18,
+     2
+    ],
+    [
+     19,
+     2
+    ],
+    [
+     17,
+     3
+    ],
+    [
+     19,
+     3
+    ]
+   ],
+   "zones": [
+    [
+     "rgba(66, 165, 245, 0.10)",
+     8,
+     23,
+     12,
+     6
+    ],
+    [
+     "rgba(239, 83, 80, 0.10)",
+     16,
+     1,
+     5,
+     4
+    ],
+    [
+     "rgba(40, 36, 48, 0.22)",
+     24,
+     8,
+     2,
+     3
+    ]
+   ],
+   "labels": [
+    [
+     "ТУННЕЛИ",
+     4,
+     14,
+     34
+    ],
+    [
+     "НИЖНИЕ ТУННЕЛИ",
+     9,
+     15,
+     30
+    ],
+    [
+     "МИД",
+     14,
+     13,
+     48
+    ],
+    [
+     "ДВЕРИ B",
+     10,
+     3,
+     34
+    ],
+    [
+     "КОШКА",
+     19,
+     7,
+     36
+    ],
+    [
+     "ЯМА",
+     24,
+     9,
+     32
+    ],
+    [
+     "ДЛИННАЯ A",
+     27,
+     15,
+     30
+    ],
+    [
+     "СПАВН CT",
+     18,
+     1,
+     30
+    ],
+    [
+     "СПАВН Т",
+     14,
+     25,
+     40
+    ],
+    [
+     "ДЛИННЫЕ ДВЕРИ",
+     27,
+     22,
+     26
+    ]
+   ]
+  },
+  {
+   "id": "cache",
+   "name": "Кэш",
+   "sub": "Промзона: главные A и B, мид со скрипучей дверью и шоссе",
+   "theme": {
+    "ground": "#b9b79a",
+    "grid": "rgba(70, 78, 50, 0.14)",
+    "wall": "#7f8a78",
+    "wallEdge": "#434b40",
+    "wallLight": "#9aa594",
+    "mini": "#b4b297",
+    "miniWall": "#5b655a"
+   },
+   "rows": [
+    "##############################",
+    "#.......#####CCCCC####.......#",
+    "#.......#####CCCCC####.......#",
+    "#............CCCCC...........#",
+    "#............CCCCC...........#",
+    "#.......####.....#####.......#",
+    "#.......####.................#",
+    "#.......####.................#",
+    "#.......####.....#####.......#",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...............########...##",
+    "##...............########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##...#######.....########...##",
+    "##TTTTTTTTTTTTTTTTTTTTTTTTTT##",
+    "#####TTTTTTTTTTTTTTTTTTTT#####",
+    "#####TTTTTTTTTTTTTTTTTTTT#####",
+    "#####TTTTTTTTTTTTTTTTTTTT#####",
+    "#####TTTTTTTTTTTTTTTTTTTT#####",
+    "##############################"
+   ],
+   "buildings": [
+    [
+     "bunker",
+     5,
+     1,
+     2,
+     2
+    ],
+    [
+     "bunker",
+     23,
+     1,
+     2,
+     2
+    ]
+   ],
+   "extraWalls": [],
+   "crates": [
+    [
+     2,
+     3,
+     "bunker_crate"
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     27,
+     6
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     26,
+     8
+    ],
+    [
+     28,
+     3
+    ],
+    [
+     14,
+     9,
+     "bunker_crate"
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     15,
+     17
+    ],
+    [
+     14,
+     21
+    ],
+    [
+     19,
+     6
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     3,
+     12
+    ],
+    [
+     4,
+     20
+    ],
+    [
+     26,
+     11
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     8,
+     25
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     14,
+     27
+    ]
+   ],
+   "barrels": [
+    [
+     7,
+     2
+    ],
+    [
+     28,
+     5
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     26,
+     15
+    ],
+    [
+     10,
+     27
+    ],
+    [
+     22,
+     26
+    ]
+   ],
+   "trees": [
+    [
+     6,
+     27
+    ],
+    [
+     22,
+     27
+    ],
+    [
+     12,
+     24
+    ]
+   ],
+   "bushes": [
+    [
+     9,
+     28
+    ],
+    [
+     18,
+     28
+    ],
+    [
+     17,
+     24
+    ],
+    [
+     5,
+     24
+    ]
+   ],
+   "rocks": [],
+   "loot": [
+    [
+     "awm",
+     27,
+     4,
+     1
+    ],
+    [
+     "m249",
+     25,
+     7,
+     1
+    ],
+    [
+     "scar",
+     2,
+     4,
+     1
+    ],
+    [
+     "vector",
+     6,
+     6,
+     1
+    ],
+    [
+     "medkit",
+     14,
+     11,
+     1
+    ],
+    [
+     "medkit",
+     14,
+     19,
+     1
+    ],
+    [
+     "vest3",
+     26,
+     5,
+     1
+    ],
+    [
+     "helmet3",
+     24,
+     4,
+     1
+    ],
+    [
+     "frag",
+     14,
+     7,
+     2
+    ],
+    [
+     "frag",
+     8,
+     26,
+     2
+    ],
+    [
+     "molotov",
+     20,
+     6,
+     2
+    ],
+    [
+     "smoke",
+     9,
+     25,
+     2
+    ],
+    [
+     "smoke",
+     15,
+     1,
+     2
+    ],
+    [
+     "ammo_556",
+     19,
+     6,
+     60
+    ],
+    [
+     "ammo_762",
+     8,
+     14,
+     60
+    ],
+    [
+     "ammo_556",
+     26,
+     14,
+     60
+    ],
+    [
+     "painkiller",
+     16,
+     2,
+     1
+    ],
+    [
+     "bandage",
+     13,
+     26,
+     3
+    ],
+    [
+     "ammo_762",
+     3,
+     15,
+     60
+    ]
+   ],
+   "sites": [
+    [
+     "A",
+     26,
+     4,
+     330
+    ],
+    [
+     "B",
+     3,
+     5,
+     330
+    ]
+   ],
+   "spawnsBlue": [
+    [
+     10,
+     26
+    ],
+    [
+     12,
+     26
+    ],
+    [
+     14,
+     26
+    ],
+    [
+     16,
+     26
+    ],
+    [
+     18,
+     26
+    ]
+   ],
+   "spawnsRed": [
+    [
+     14,
+     2
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     2
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     16,
+     3
+    ]
+   ],
+   "zones": [
+    [
+     "rgba(66, 165, 245, 0.10)",
+     5,
+     25,
+     20,
+     4
+    ],
+    [
+     "rgba(239, 83, 80, 0.10)",
+     13,
+     1,
+     5,
+     4
+    ]
+   ],
+   "labels": [
+    [
+     "ГЛАВНАЯ B",
+     3,
+     14,
+     30
+    ],
+    [
+     "ГЛАВНАЯ A",
+     26,
+     14,
+     30
+    ],
+    [
+     "МИД",
+     14,
+     13,
+     48
+    ],
+    [
+     "СКРИПУЧАЯ",
+     19,
+     6,
+     30
+    ],
+    [
+     "ШОССЕ",
+     8,
+     14,
+     34
+    ],
+    [
+     "СПАВН CT",
+     15,
+     1,
+     30
+    ],
+    [
+     "СПАВН Т",
+     14,
+     26,
+     40
+    ]
+   ]
+  }
+ ],
+ "MODE_OPTIONS": [
+  {
+   "id": "br2",
+   "label": "КБ: дуо",
+   "size": "10 команд",
+   "desc": "20 бойцов · по 2 в команде"
+  },
+  {
+   "id": "br3",
+   "label": "КБ: трио",
+   "size": "10 команд",
+   "desc": "30 бойцов · по 3 в команде"
+  },
+  {
+   "id": "br4",
+   "label": "КБ: компания",
+   "size": "10 команд",
+   "desc": "40 бойцов · по 4 в команде"
+  },
+  {
+   "id": "br",
+   "label": "Королевская битва",
+   "size": "10×10 км",
+   "desc": "60 бойцов · Карта 10×10 км · Боты"
+  },
+  {
+   "id": "tdm",
+   "label": "Командный бой",
+   "size": "1×1 км",
+   "desc": "6×6 · Карта 1×1 км · до 25 киллов"
+  },
+  {
+   "id": "bomb",
+   "label": "Закладка бомбы",
+   "size": "2×2 км",
+   "desc": "5×5 · Карта 2×2 км · до 3 побед"
+  },
+  {
+   "id": "horde",
+   "label": "Осада",
+   "size": "1×1 км",
+   "desc": "10 волн рейдеров · Карта 1×1 км · удержи склад"
+  }
+ ]
+}
